@@ -1,0 +1,69 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+  min-height: 100vh;
+  background-image: linear-gradient(
+    to bottom,
+    hsl(141, 74%, 15%),
+    hsl(141deg 75% 5%)
+  );
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+.container-aplicativo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+}
+
+#capitulo {
+  font-size: 22.4px;
+  font-weight: bold;
+  text-align: center;
+}
+
+#container-botoes {
+  display: flex;
+  gap: 10px;
+}
+
+#nome-autor {
+  font-size: 19.2px;
+}
+
+/* Quando passar o mouse em cima dos icones, o mouse fica clicavel */
+svg {
+  cursor: pointer;
+}
+
+#anterior,
+#proximo {
+  width: 40px;
+}
+
+#play-pause {
+  width: 60px;
+}
+
+.pause {
+  display: none;
+}
+
+/* se tiver tocando o play nao aparece */
+.tocando .play {
+  display: none;
+}
+
+.tocando .pause {
+  display: block;
+}
